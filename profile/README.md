@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" alt="KuroLogic — Engenharia Digital, Software, Web 3D, Multi-IA e Hardware" width="100%" />
+<img src="./org-banner.svg" alt="KuroLogic — Engenharia Digital, Software, Web 3D, Multi-IA e Hardware" width="100%" />
 
 <br />
 <br />
