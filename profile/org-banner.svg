@@ -1,0 +1,308 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" fill="none" role="img" aria-label="KuroLogic — Estúdio de Engenharia Digital: Software, Web 3D, Multi-IA e Hardware">
+  <defs>
+    <!-- Deep Cosmic Canvas -->
+    <linearGradient id="bgCanvas" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#040312" />
+      <stop offset="55%" stop-color="#080620" />
+      <stop offset="100%" stop-color="#110D2E" />
+    </linearGradient>
+
+    <!-- Signature KuroLogic Brand Gradient -->
+    <linearGradient id="wolfGrad" x1="15%" y1="90%" x2="85%" y2="10%">
+      <stop offset="0%" stop-color="#2E6BFF" />
+      <stop offset="50%" stop-color="#8364FF" />
+      <stop offset="100%" stop-color="#D6BCFA" />
+    </linearGradient>
+
+    <!-- Horizon Laser Beam -->
+    <linearGradient id="laserBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B6BFF" stop-opacity="0" />
+      <stop offset="22%" stop-color="#3B6BFF" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#C4B5FD" stop-opacity="0.95" />
+      <stop offset="78%" stop-color="#7C5CFF" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#3B6BFF" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- PCB Trace Gradients (userSpaceOnUse so horizontal lines render crisply) -->
+    <linearGradient id="traceLeft" gradientUnits="userSpaceOnUse" x1="322" y1="134" x2="516" y2="134">
+      <stop offset="0%" stop-color="#3B6BFF" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0.9" />
+    </linearGradient>
+    <linearGradient id="traceRight" gradientUnits="userSpaceOnUse" x1="878" y1="134" x2="684" y2="134">
+      <stop offset="0%" stop-color="#3B6BFF" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0.9" />
+    </linearGradient>
+
+    <!-- Glass Panel Surface -->
+    <linearGradient id="glassSurface" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#131036" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#09081F" stop-opacity="0.92" />
+    </linearGradient>
+
+    <!-- Outer Border -->
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B6BFF" stop-opacity="0.5" />
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#3B6BFF" stop-opacity="0.5" />
+    </linearGradient>
+
+    <!-- Center Core Halo -->
+    <radialGradient id="centerAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7C5CFF" stop-opacity="0.42" />
+      <stop offset="45%" stop-color="#3B6BFF" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#040312" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="floorGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6D5BFF" stop-opacity="0.26" />
+      <stop offset="60%" stop-color="#2E6BFF" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#040312" stop-opacity="0" />
+    </radialGradient>
+
+    <clipPath id="bannerClip">
+      <rect x="2" y="2" width="1196" height="376" rx="22" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    <!-- Base Background -->
+    <rect x="2" y="2" width="1196" height="376" rx="22" fill="url(#bgCanvas)" />
+
+    <!-- Ambient Center & Horizon Auras -->
+    <circle cx="600" cy="132" r="240" fill="url(#centerAura)" />
+    <ellipse cx="600" cy="345" rx="520" ry="110" fill="url(#floorGlow)" />
+
+    <!-- Subtle Starfield Micro-Dots -->
+    <g fill="#C4B5FD">
+      <circle cx="130" cy="34" r="1" fill-opacity="0.35" />
+      <circle cx="380" cy="44" r="1.3" fill-opacity="0.45" />
+      <circle cx="465" cy="28" r="1" fill-opacity="0.28" />
+      <circle cx="745" cy="32" r="1.2" fill-opacity="0.4" />
+      <circle cx="835" cy="48" r="1" fill-opacity="0.3" />
+      <circle cx="1065" cy="36" r="1.2" fill-opacity="0.35" />
+      <circle cx="395" cy="250" r="1" fill-opacity="0.3" />
+      <circle cx="808" cy="246" r="1.1" fill-opacity="0.3" />
+    </g>
+
+    <!-- 3D Perspective Cyber Floor Grid -->
+    <g stroke="#8B75FF" stroke-width="1">
+      <!-- Horizontal Perspective Planes -->
+      <line x1="0" y1="274" x2="1200" y2="274" stroke-opacity="0.08" />
+      <line x1="0" y1="296" x2="1200" y2="296" stroke-opacity="0.1" />
+      <line x1="0" y1="322" x2="1200" y2="322" stroke-opacity="0.12" />
+      <line x1="0" y1="352" x2="1200" y2="352" stroke-opacity="0.15" />
+
+      <!-- Perspective Rays from Horizon Vanishing Point (600, 215) -->
+      <line x1="600" y1="274" x2="600" y2="380" stroke-opacity="0.14" />
+      <line x1="540" y1="274" x2="430" y2="380" stroke-opacity="0.12" />
+      <line x1="480" y1="274" x2="240" y2="380" stroke-opacity="0.1" />
+      <line x1="420" y1="274" x2="40" y2="380" stroke-opacity="0.08" />
+      <line x1="660" y1="274" x2="770" y2="380" stroke-opacity="0.12" />
+      <line x1="720" y1="274" x2="960" y2="380" stroke-opacity="0.1" />
+      <line x1="780" y1="274" x2="1160" y2="380" stroke-opacity="0.08" />
+    </g>
+
+    <!-- ========================================================= -->
+    <!-- PCB CIRCUIT TRACES CONNECTING WINGS TO CENTRAL MONOLITH   -->
+    <!-- ========================================================= -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Left Wing -> Center -->
+      <path d="M 322 108 L 412 108 L 434 96 L 516 96" stroke="url(#traceLeft)" stroke-width="1.3" stroke-dasharray="3 5" />
+      <path d="M 322 134 L 504 134" stroke="url(#traceLeft)" stroke-width="2" />
+      <path d="M 322 160 L 412 160 L 434 172 L 516 172" stroke="url(#traceLeft)" stroke-width="1.3" />
+
+      <!-- Right Wing -> Center -->
+      <path d="M 878 108 L 788 108 L 766 96 L 684 96" stroke="url(#traceRight)" stroke-width="1.3" stroke-dasharray="3 5" />
+      <path d="M 878 134 L 696 134" stroke="url(#traceRight)" stroke-width="2" />
+      <path d="M 878 160 L 788 160 L 766 172 L 684 172" stroke="url(#traceRight)" stroke-width="1.3" />
+    </g>
+
+    <!-- Circuit Solder Nodes -->
+    <g>
+      <circle cx="322" cy="134" r="3.5" fill="#3B6BFF" />
+      <circle cx="434" cy="96" r="2.5" fill="#7C5CFF" />
+      <circle cx="434" cy="172" r="2.5" fill="#7C5CFF" />
+      <circle cx="504" cy="134" r="4" fill="#C4B5FD" />
+
+      <circle cx="878" cy="134" r="3.5" fill="#3B6BFF" />
+      <circle cx="766" cy="96" r="2.5" fill="#7C5CFF" />
+      <circle cx="766" cy="172" r="2.5" fill="#7C5CFF" />
+      <circle cx="696" cy="134" r="4" fill="#C4B5FD" />
+    </g>
+
+    <!-- ========================================================= -->
+    <!-- LEFT WING: MULTI-IA CLI TERMINAL MODULE                   -->
+    <!-- ========================================================= -->
+    <g transform="translate(44, 52)">
+      <rect x="0" y="0" width="278" height="178" rx="14" fill="url(#glassSurface)" stroke="#7C5CFF" stroke-opacity="0.4" stroke-width="1.2" />
+      <!-- Window Header -->
+      <path d="M 1 14 A 13 13 0 0 1 14 1 L 264 1 A 13 13 0 0 1 277 14 L 277 30 L 1 30 Z" fill="#181442" fill-opacity="0.85" />
+      <line x1="1" y1="30" x2="277" y2="30" stroke="#A78BFA" stroke-opacity="0.2" stroke-width="1" />
+      <circle cx="18" cy="15.5" r="4" fill="#FF5F56" fill-opacity="0.85" />
+      <circle cx="31" cy="15.5" r="4" fill="#FFBD2E" fill-opacity="0.85" />
+      <circle cx="44" cy="15.5" r="4" fill="#34D399" fill-opacity="0.9" />
+      <text x="62" y="19" fill="#9D98C7" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" font-weight="600">
+        kuro@cli ~ multi-ia
+      </text>
+
+      <!-- CLI Lines -->
+      <g font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11">
+        <text x="16" y="54" fill="#C4B5FD" font-weight="600">$ kuro agents --sync</text>
+
+        <text x="16" y="78" fill="#8A86B0">▸</text>
+        <text x="30" y="78" fill="#F4F7FB">codex</text>
+        <text x="260" y="78" fill="#34D399" text-anchor="end" font-weight="600">[ACTIVE]</text>
+
+        <text x="16" y="100" fill="#8A86B0">▸</text>
+        <text x="30" y="100" fill="#F4F7FB">claude-code</text>
+        <text x="260" y="100" fill="#34D399" text-anchor="end" font-weight="600">[ACTIVE]</text>
+
+        <text x="16" y="122" fill="#8A86B0">▸</text>
+        <text x="30" y="122" fill="#F4F7FB">antigravity</text>
+        <text x="260" y="122" fill="#34D399" text-anchor="end" font-weight="600">[ACTIVE]</text>
+
+        <line x1="16" y1="138" x2="262" y2="138" stroke="#A78BFA" stroke-opacity="0.16" stroke-width="1" />
+
+        <text x="16" y="159" fill="#A78BFA" font-size="10.5">✓ DevQuarters // 3 agentes em rede</text>
+      </g>
+    </g>
+
+    <!-- ========================================================= -->
+    <!-- RIGHT WING: ENGINEERING, WEB 3D & HARDWARE LAB MODULE     -->
+    <!-- ========================================================= -->
+    <g transform="translate(878, 52)">
+      <rect x="0" y="0" width="278" height="178" rx="14" fill="url(#glassSurface)" stroke="#3B6BFF" stroke-opacity="0.42" stroke-width="1.2" />
+      <!-- Window Header -->
+      <path d="M 1 14 A 13 13 0 0 1 14 1 L 264 1 A 13 13 0 0 1 277 14 L 277 30 L 1 30 Z" fill="#181442" fill-opacity="0.85" />
+      <line x1="1" y1="30" x2="277" y2="30" stroke="#A78BFA" stroke-opacity="0.2" stroke-width="1" />
+      <circle cx="18" cy="15.5" r="4" fill="#34D399" />
+      <circle cx="18" cy="15.5" r="7.5" fill="#34D399" fill-opacity="0.22" />
+      <text x="33" y="19" fill="#9D98C7" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" font-weight="600">
+        bancada // eng.telemetry
+      </text>
+      <text x="260" y="19" fill="#34D399" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700">
+        ONLINE
+      </text>
+
+      <!-- Telemetry Rows -->
+      <g font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8">
+        <text x="16" y="54" fill="#8A86B0">SOFTWARE</text>
+        <text x="260" y="54" fill="#F4F7FB" text-anchor="end" font-weight="600">WEB · DESKTOP · API</text>
+
+        <text x="16" y="77" fill="#8A86B0">WEBGL 3D</text>
+        <text x="260" y="77" fill="#C4B5FD" text-anchor="end" font-weight="600">THREE.JS // 60 FPS</text>
+
+        <text x="16" y="100" fill="#8A86B0">HARDWARE</text>
+        <text x="260" y="100" fill="#F4F7FB" text-anchor="end" font-weight="600">REPARO &amp; UPGRADES</text>
+
+        <text x="16" y="123" fill="#8A86B0">DESIGN</text>
+        <text x="260" y="123" fill="#34D399" text-anchor="end" font-weight="600">TOKENS · WCAG AA+</text>
+
+        <line x1="16" y1="138" x2="262" y2="138" stroke="#A78BFA" stroke-opacity="0.16" stroke-width="1" />
+      </g>
+
+      <!-- Diagnostic Signal Analyzer Bars -->
+      <g transform="translate(16, 147)" fill="url(#wolfGrad)">
+        <rect x="0" y="8" width="10" height="10" rx="2" fill-opacity="0.55" />
+        <rect x="15" y="4" width="10" height="14" rx="2" fill-opacity="0.75" />
+        <rect x="30" y="1" width="10" height="17" rx="2" />
+        <rect x="45" y="6" width="10" height="12" rx="2" fill-opacity="0.7" />
+        <rect x="60" y="2" width="10" height="16" rx="2" fill-opacity="0.9" />
+        <rect x="75" y="5" width="10" height="13" rx="2" fill-opacity="0.65" />
+        <rect x="90" y="0" width="10" height="18" rx="2" />
+        <rect x="105" y="7" width="10" height="11" rx="2" fill-opacity="0.6" />
+      </g>
+      <text x="260" y="160" fill="#9D98C7" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10">
+        SLA 99.98%
+      </text>
+    </g>
+
+    <!-- ========================================================= -->
+    <!-- CENTRAL MONUMENTAL CREST & STUDIO MASTHEAD                -->
+    <!-- ========================================================= -->
+    <g transform="translate(600, 124)">
+      <!-- Outer HUD Corner Brackets -->
+      <g stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1.5" fill="none">
+        <path d="M -86 -44 L -86 -62 L -68 -62" />
+        <path d="M 86 -44 L 86 -62 L 68 -62" />
+        <path d="M -86 44 L -86 62 L -68 62" />
+        <path d="M 86 44 L 86 62 L 68 62" />
+      </g>
+
+      <!-- Chamfered Octagon Monolith Shield -->
+      <polygon
+        points="-28,-68 28,-68 68,-28 68,28 28,68 -28,68 -68,28 -68,-28"
+        fill="#07051A"
+        stroke="url(#wolfGrad)"
+        stroke-width="2.4"
+      />
+      <polygon
+        points="-23,-58 23,-58 58,-23 58,23 23,58 -23,58 -58,23 -58,-23"
+        fill="#100C2E"
+        fill-opacity="0.65"
+        stroke="#C4B5FD"
+        stroke-opacity="0.28"
+        stroke-width="1.1"
+      />
+
+      <!-- Large Official KuroLogic Wolf Crest Centered -->
+      <g transform="translate(-41.6, -42.5) scale(2.6)" fill="url(#wolfGrad)">
+        <polygon points="7,5 13.5,12 10.5,17.5 6,10.5" />
+        <polygon points="25,5 18.5,12 21.5,17.5 26,10.5" />
+        <polygon points="11.8,14 15.2,17.2 14.7,21 11.2,18.2" />
+        <polygon points="20.2,14 16.8,17.2 17.3,21 20.8,18.2" />
+        <polygon points="9.2,19 14.5,22.5 15.4,28 10.5,23" />
+        <polygon points="22.8,19 17.5,22.5 16.6,28 21.5,23" />
+      </g>
+    </g>
+
+    <!-- Centered Monumental Studio Title -->
+    <text
+      x="600"
+      y="244"
+      text-anchor="middle"
+      fill="#F4F7FB"
+      font-family="'Poppins', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+      font-size="46"
+      font-weight="800"
+      letter-spacing="1"
+    >
+      KUROLOGIC<tspan fill="#A78BFA">_</tspan>
+    </text>
+
+    <!-- Wide-Tracked Architectural Subtitle -->
+    <text
+      x="600"
+      y="275"
+      text-anchor="middle"
+      fill="#C4B5FD"
+      font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace"
+      font-size="12.5"
+      font-weight="600"
+      letter-spacing="2.4"
+    >
+      ENGENHARIA DE SOFTWARE  ·  WEB 3D  ·  MULTI-IA CLI  ·  HARDWARE
+    </text>
+
+    <!-- Sweeping Laser Horizon Line -->
+    <rect x="140" y="296" width="920" height="2" fill="url(#laserBeam)" />
+    <circle cx="600" cy="297" r="3.5" fill="#E9D5FF" />
+
+    <!-- Bottom Collective Builders Signature -->
+    <text
+      x="600"
+      y="334"
+      text-anchor="middle"
+      fill="#9D98C7"
+      font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace"
+      font-size="11.5"
+      font-weight="500"
+      letter-spacing="1.6"
+    >
+      COLETIVO DE ENGENHARIA  //  @YOSHIAKITSU  ·  @RONINROXIN  ·  @JVTXR  //  BRASIL
+    </text>
+  </g>
+
+  <!-- Crisp Outer Frame -->
+  <rect x="2" y="2" width="1196" height="376" rx="22" stroke="url(#frameGrad)" stroke-width="2" />
+</svg>
